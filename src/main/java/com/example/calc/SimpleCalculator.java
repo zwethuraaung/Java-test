@@ -10,6 +10,6 @@ public class SimpleCalculator {
     // Code smell: average implemented with integer division and duplication
     public double average(int a, int b) {
         int sum = a + b;
-        return sum / 2; // loses .5 for odd sums
+            return sum / 2.0; // loses .5 for odd sums
     }
 }
